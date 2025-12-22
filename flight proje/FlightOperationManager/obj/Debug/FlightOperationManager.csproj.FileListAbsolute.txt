@@ -1,0 +1,36 @@
+C:\Users\tunal\Source\Repos\FlightOperationManager4152152133\FlightOperationManager\bin\Debug\bin\Debug\Data\Ucusdata.txt
+C:\Users\tunal\Source\Repos\FlightOperationManager4152152133\FlightOperationManager\bin\Debug\FlightOperationManager.exe.config
+C:\Users\tunal\Source\Repos\FlightOperationManager4152152133\FlightOperationManager\bin\Debug\FlightOperationManager.exe
+C:\Users\tunal\Source\Repos\FlightOperationManager4152152133\FlightOperationManager\bin\Debug\FlightOperationManager.pdb
+C:\Users\tunal\Source\Repos\FlightOperationManager4152152133\FlightOperationManager\obj\Debug\FlightOperationManager.csproj.AssemblyReference.cache
+C:\Users\tunal\Source\Repos\FlightOperationManager4152152133\FlightOperationManager\obj\Debug\FlightOperationManager.exe.config
+C:\Users\tunal\Source\Repos\FlightOperationManager4152152133\FlightOperationManager\obj\Debug\FlightOperationManager.CrewManagementForm.resources
+C:\Users\tunal\Source\Repos\FlightOperationManager4152152133\FlightOperationManager\obj\Debug\FlightOperationManager.DelayForm.resources
+C:\Users\tunal\Source\Repos\FlightOperationManager4152152133\FlightOperationManager\obj\Debug\FlightOperationManager.FlightManagementForm.resources
+C:\Users\tunal\Source\Repos\FlightOperationManager4152152133\FlightOperationManager\obj\Debug\FlightOperationManager.GateAssignmentForm.resources
+C:\Users\tunal\Source\Repos\FlightOperationManager4152152133\FlightOperationManager\obj\Debug\FlightOperationManager.MainMenuForm.resources
+C:\Users\tunal\Source\Repos\FlightOperationManager4152152133\FlightOperationManager\obj\Debug\FlightOperationManager.OperationTrackingForm.resources
+C:\Users\tunal\Source\Repos\FlightOperationManager4152152133\FlightOperationManager\obj\Debug\FlightOperationManager.Properties.Resources.resources
+C:\Users\tunal\Source\Repos\FlightOperationManager4152152133\FlightOperationManager\obj\Debug\FlightOperationManager.ReportingForm.resources
+C:\Users\tunal\Source\Repos\FlightOperationManager4152152133\FlightOperationManager\obj\Debug\FlightOperationManager.csproj.GenerateResource.cache
+C:\Users\tunal\Source\Repos\FlightOperationManager4152152133\FlightOperationManager\obj\Debug\FlightOperationManager.csproj.CoreCompileInputs.cache
+C:\Users\tunal\Source\Repos\FlightOperationManager4152152133\FlightOperationManager\obj\Debug\FlightOperationManager.exe
+C:\Users\tunal\Source\Repos\FlightOperationManager4152152133\FlightOperationManager\obj\Debug\FlightOperationManager.pdb
+C:\Users\tunal\Desktop\flight proje\FlightOperationManager\bin\Debug\bin\Debug\Data\Ucusdata.txt
+C:\Users\tunal\Desktop\flight proje\FlightOperationManager\bin\Debug\FlightOperationManager.exe.config
+C:\Users\tunal\Desktop\flight proje\FlightOperationManager\bin\Debug\FlightOperationManager.exe
+C:\Users\tunal\Desktop\flight proje\FlightOperationManager\bin\Debug\FlightOperationManager.pdb
+C:\Users\tunal\Desktop\flight proje\FlightOperationManager\obj\Debug\FlightOperationManager.csproj.AssemblyReference.cache
+C:\Users\tunal\Desktop\flight proje\FlightOperationManager\obj\Debug\FlightOperationManager.exe.config
+C:\Users\tunal\Desktop\flight proje\FlightOperationManager\obj\Debug\FlightOperationManager.CrewManagementForm.resources
+C:\Users\tunal\Desktop\flight proje\FlightOperationManager\obj\Debug\FlightOperationManager.DelayForm.resources
+C:\Users\tunal\Desktop\flight proje\FlightOperationManager\obj\Debug\FlightOperationManager.FlightManagementForm.resources
+C:\Users\tunal\Desktop\flight proje\FlightOperationManager\obj\Debug\FlightOperationManager.GateAssignmentForm.resources
+C:\Users\tunal\Desktop\flight proje\FlightOperationManager\obj\Debug\FlightOperationManager.MainMenuForm.resources
+C:\Users\tunal\Desktop\flight proje\FlightOperationManager\obj\Debug\FlightOperationManager.OperationTrackingForm.resources
+C:\Users\tunal\Desktop\flight proje\FlightOperationManager\obj\Debug\FlightOperationManager.Properties.Resources.resources
+C:\Users\tunal\Desktop\flight proje\FlightOperationManager\obj\Debug\FlightOperationManager.ReportingForm.resources
+C:\Users\tunal\Desktop\flight proje\FlightOperationManager\obj\Debug\FlightOperationManager.csproj.GenerateResource.cache
+C:\Users\tunal\Desktop\flight proje\FlightOperationManager\obj\Debug\FlightOperationManager.csproj.CoreCompileInputs.cache
+C:\Users\tunal\Desktop\flight proje\FlightOperationManager\obj\Debug\FlightOperationManager.exe
+C:\Users\tunal\Desktop\flight proje\FlightOperationManager\obj\Debug\FlightOperationManager.pdb
